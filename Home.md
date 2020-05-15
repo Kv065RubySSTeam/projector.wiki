@@ -1,4 +1,2 @@
-# Home page
-
 * Retro
 * SPIKE
