@@ -16,9 +16,9 @@ Completed tasks:
 
 
 Checklist for further improvements
-* [ ] Retro sprint +2
-* [ ] Estimate tasks +2
-* [ ] Theoretical knowledge +6
-* [ ] Code freeze +5
-* [ ] GitFlow +1
-* [ ] Daily
+* [ ] Retro sprint +2  +
+* [ ] Estimate tasks +2 -
+* [ ] Theoretical knowledge +6 +(SPIKE~)
+* [ ] Code freeze +5 (Demo3)
+* [ ] GitFlow +1 ~
+* [ ] Daily ~
